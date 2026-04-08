@@ -1,0 +1,54 @@
+/*comentario css*/
+body {
+    background-color: rgb(90, 206, 161);
+}
+h2, h1, h3, h4, h5, h6 {
+   text-align: center;
+   color: rgb(39, 167, 8);
+}
+/*estrutura do menu*/
+#bodyindex{
+    background-color: rgba(182, 170, 243, 0.836);
+    text-align: left;
+    border-width: 20px;
+    margin: 5px auto;
+    border: rgb(92, 83, 216) solid 8px;
+}
+.menu {
+    list-style: none;
+    border: 2px solid black;
+    float: left;
+}
+.menu li {
+    position: relative;
+    float: left;
+    border-right: 8px solid royalblue;
+}
+.menu li a {
+    color: rgb(20, 87, 104);
+    text-decoration: none;
+    padding: 5px 10px;
+    display: block;
+}
+.menu li a:hover{
+    background-color: cornflowerblue;
+    color: blanchedalmond;
+    box-shadow: 3px 10px 0px black;
+    text-shadow: 0px 0px 5px rgb(255, 0, 0);
+}
+.menu li ul{
+    position: absolute;
+    top: 26px;
+    left: 0px;
+    background-color: aqua;
+    display: none;
+}
+.menu li:hover ul{
+    display: flex;
+}
+.menu li ul li{
+    border: 2px solid rgba(194, 90, 90, 0.753);
+    display: block;
+    width: 100px;
+}
+/*estilização do rotape*/

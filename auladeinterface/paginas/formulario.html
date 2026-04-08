@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulário</title>
+    <link rel="StyleSheet" type="text/css" href="../style.css"/>
+</head>
+<body>
+    <!--posibilidades de uso do css e js-->
+    <style>
+        /**/
+    </style>
+    <script>
+        //comentario
+    </script>
+    <h2>formulário</h2>
+    <form action="wwww.sql" method="post">
+        <p>nome:  <input type="text" name="nome" placeholder="Escreva seu nome" size="40"/></p>
+        <p>telefone: <input type="tel" placeholder="(00)0000-0000" maxlength="14"</p>
+        <p>Data de nacimento:  <input type="date"</p>
+        <p>senha: <input type="password" maxlength="8"</p>
+        <p>Email: <input type="email" placeholder="Incira o email"</p>
+        <p>Idade <input type="number"</p>
+        <p>comentarios: 
+            <textarea rows="10" cols="10"></textarea>
+        </p>
+        <!--estrutura de opiçao-->
+        <p>estado de nacimento: </p>
+        <br />
+        <input type="radio" name="estados" value="df"/>df 
+        <br/>
+        <input type="radio" name="estados" value="go"/>go
+        <br/>
+        <input type="radio" name="estados" value="mg"/>mg
+        <br />
+        <input type="radio" name="estados" value="ba"/>ba
+        <br />
+        <input type="radio" name="estados" value="sp"/>sp
+        <br />
+
+        <!--estrutura de seleção-->
+        <p>time de futebol:</p>
+        <select>
+            <option></option>
+            <option value="flamengo">flamengo</option>
+            <option value="corintias">corintias</option>
+            <option value="gremio">gremio</option>
+            <option value="crs">crs</option>
+        </select>
+        <br />
+        <br />
+        <!--checkbox e envio-->
+        <p><input type="checkbox">aceito torcer pelo flamengo</p>
+        <p><input type="checkbox">aceito os termos</p>
+        <p><input type="checkbox">aceito as normas</p>
+
+        <input type="reset" name="reset"/>
+        <input type="submit" name="enviar"/>
+    </form>
+    <!--fieldset-->
+    <fieldset>
+        <legend align="center">formulario do flamengo</legend>
+        <label>nome: <input type="text"</label>
+        <br/>
+        <label>nome: <input type="text"</label>
+    </fieldset>
+
+</body>
+</html>
